@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스펙톡 | 스펙부터 따지는 가성비 기준 — 추천 제품 모음</title>
+<meta name="description" content="스펙톡이 스펙과 실제 가격, 상품평까지 확인하고 고른 가성비 IT·가전·절약템 모음. 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.">
+<link rel="canonical" href="https://94cube-sys.github.io/spectok-picks/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="스펙톡 | 스펙부터 따지는 가성비 기준">
+<meta property="og:description" content="스펙과 실제 가격, 상품평까지 확인하고 고른 추천 제품 모음. 쿠팡 파트너스 활동 고지 포함.">
+<meta property="og:url" content="https://94cube-sys.github.io/spectok-picks/">
+<meta property="og:image" content="https://94cube-sys.github.io/spectok-picks/assets/mouse-vertical.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<style>
+:root{
+  --navy:#0b1933;
+  --navy-2:#102246;
+  --panel:#132a52;
+  --panel-2:#0f2142;
+  --line:rgba(255,255,255,.10);
+  --mint:#2fe0a4;
+  --mint-deep:#14b782;
+  --ink:#f1f0eb;
+  --muted:#a9b7d0;
+  --amber:#ffd166;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:radial-gradient(1200px 600px at 50% -100px,#173468 0%,var(--navy) 55%,#081326 100%);
+  color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,sans-serif;
+  line-height:1.55;min-height:100vh;
+}
+a{color:inherit}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px 48px}
+header.top{display:flex;align-items:center;gap:12px;padding:22px 0 14px}
+header.top img.logo{width:52px;height:52px;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.brand-name{font-size:24px;font-weight:800;letter-spacing:-.5px;line-height:1.1}
+.brand-name span{color:var(--mint)}
+.brand-tag{font-size:13px;color:var(--muted);margin-top:2px}
+.yt-btn{margin-left:auto;display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);font-size:12.5px;font-weight:600;text-decoration:none;white-space:nowrap}
+.yt-btn:hover{background:rgba(255,255,255,.12)}
+.yt-btn .dot{width:8px;height:8px;border-radius:50%;background:var(--mint);display:inline-block}
+
+.disclosure{
+  display:flex;gap:10px;align-items:flex-start;background:rgba(47,224,164,.10);border:1px solid rgba(47,224,164,.45);
+  border-radius:14px;padding:12px 14px;font-size:13px;font-weight:600;color:#dff9ee;margin:4px 0 18px;
+}
+.disclosure .ico{font-size:15px;line-height:1.4}
+.disclosure small{display:block;font-weight:400;color:var(--muted);margin-top:2px;font-size:11.5px}
+
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);font:inherit;font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:999px;cursor:pointer;transition:.15s}
+.chip .cnt{display:inline-block;margin-left:5px;font-size:11.5px;color:var(--muted);font-weight:700}
+.chip[aria-pressed="true"]{background:var(--mint);border-color:var(--mint);color:#06231a}
+.chip[aria-pressed="true"] .cnt{color:#0a3b2c}
+
+.card{
+  background:linear-gradient(180deg,var(--panel) 0%,var(--panel-2) 100%);
+  border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-bottom:18px;
+  box-shadow:0 14px 40px rgba(0,0,0,.30);
+}
+.card-media{position:relative;background:#0c1c3a}
+.card-media img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.rank{position:absolute;top:12px;left:12px;background:var(--mint);color:#06231a;font-weight:800;font-size:12px;padding:4px 9px;border-radius:999px;letter-spacing:.3px}
+.cat-tag{position:absolute;top:12px;right:12px;background:rgba(8,19,38,.78);border:1px solid var(--line);color:var(--ink);font-size:11.5px;font-weight:600;padding:4px 9px;border-radius:999px}
+.card-body{padding:16px 16px 18px}
+.card-body h2{font-size:18px;line-height:1.35;margin:0 0 6px;letter-spacing:-.3px}
+.sub{font-size:12.5px;color:var(--muted);margin:0 0 12px}
+.price-row{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.price{font-size:26px;font-weight:800;color:var(--mint);letter-spacing:-.5px}
+.price-note{font-size:12px;color:var(--muted)}
+.meta{display:flex;gap:8px;flex-wrap:wrap;font-size:12px;margin-bottom:14px}
+.meta span{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
+.meta .star{color:var(--amber);font-weight:700}
+
+.spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}
+.spec{background:rgba(8,19,38,.55);border:1px solid var(--line);border-radius:12px;padding:9px 10px}
+.spec dt{font-size:11px;color:var(--muted);margin:0 0 2px}
+.spec dd{margin:0;font-size:13.5px;font-weight:700;letter-spacing:-.2px}
+
+.criteria{background:rgba(47,224,164,.07);border:1px dashed rgba(47,224,164,.4);border-radius:14px;padding:12px 14px;margin-bottom:16px}
+.criteria h3{margin:0 0 6px;font-size:13px;color:var(--mint);letter-spacing:.2px}
+.criteria ul{margin:0;padding-left:18px;font-size:13px}
+.criteria li{margin:3px 0}
+.criteria li b{color:#fff}
+
+.cta{
+  display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
+  background:linear-gradient(135deg,var(--mint) 0%,#19c98f 100%);color:#052018;text-decoration:none;
+  font-size:16px;font-weight:800;padding:15px 16px;border-radius:14px;letter-spacing:-.2px;
+  box-shadow:0 8px 22px rgba(47,224,164,.25);
+}
+.cta:hover{filter:brightness(1.05)}
+.cta small{display:block;font-weight:600;font-size:11px;opacity:.75}
+.cta .arrow{font-size:18px}
+.fineprint{font-size:11.5px;color:var(--muted);margin:10px 2px 0;line-height:1.5}
+
+.empty{display:none;background:rgba(255,255,255,.04);border:1px dashed var(--line);border-radius:16px;padding:26px 16px;text-align:center;color:var(--muted);font-size:13.5px;margin-bottom:18px}
+
+section.block{margin-top:26px}
+section.block h2{font-size:16px;margin:0 0 10px;letter-spacing:-.2px}
+section.block h2 em{font-style:normal;color:var(--mint)}
+.steps{display:grid;gap:10px}
+.step{display:flex;gap:12px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.step .num{flex:0 0 28px;height:28px;border-radius:9px;background:var(--mint);color:#06231a;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:13px}
+.step b{display:block;font-size:14px}
+.step p{margin:2px 0 0;font-size:12.5px;color:var(--muted)}
+
+footer{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+footer .links{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+footer .disc-foot{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:#dff9ee;font-weight:600;margin-bottom:10px}
+
+@media (max-width:420px){
+  .spec-grid{grid-template-columns:1fr 1fr}
+  .brand-name{font-size:22px}
+  .yt-btn span.lbl{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <img class="logo" src="assets/logo.png" alt="스펙톡 로고" width="52" height="52">
+    <div>
+      <div class="brand-name">스펙<span>톡</span></div>
+      <div class="brand-tag">스펙부터 따지는 가성비 기준</div>
+    </div>
+    <a class="yt-btn" href="https://www.youtube.com/@spectok_kr" target="_blank" rel="noopener">
+      <i class="dot" aria-hidden="true"></i><span class="lbl">유튜브</span> 스펙톡
+    </a>
+  </header>
+
+  <div class="disclosure" role="note" aria-label="쿠팡 파트너스 고지">
+    <span class="ico" aria-hidden="true">ⓘ</span>
+    <div>
+      이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+      <small>제품 가격·평점·배송 정보는 확인 시점 기준이며, 쿠팡에서 변동될 수 있습니다.</small>
+    </div>
+  </div>
+
+  <nav class="chips" aria-label="카테고리 필터">
+    <button class="chip" type="button" data-filter="all" aria-pressed="true">전체<span class="cnt">1</span></button>
+    <button class="chip" type="button" data-filter="it-desk" aria-pressed="false">IT·데스크<span class="cnt">1</span></button>
+    <button class="chip" type="button" data-filter="appliance" aria-pressed="false">가전<span class="cnt">0</span></button>
+    <button class="chip" type="button" data-filter="saving" aria-pressed="false">절약템<span class="cnt">0</span></button>
+  </nav>
+
+  <main id="picks">
+
+    <!-- PICK 01 -->
+    <article class="card" data-category="it-desk">
+      <div class="card-media">
+        <img src="assets/mouse-vertical.png" alt="로지텍 리프트 버티컬 무선 마우스 일러스트" loading="lazy" width="1024" height="1024">
+        <span class="rank">PICK 01</span>
+        <span class="cat-tag">IT·데스크</span>
+      </div>
+      <div class="card-body">
+        <h2>로지텍 리프트 버티컬 무선 마우스 (LIFT VERTICAL, MR0094 · 그래파이트)</h2>
+        <p class="sub">손목을 비틀지 않는 57° 버티컬 인체공학 마우스 · 쿠팡 로켓배송</p>
+
+        <div class="price-row">
+          <span class="price">64,300원</span>
+          <span class="price-note">2026-12-19 쿠팡 확인 · 무료배송</span>
+        </div>
+        <div class="meta">
+          <span class="star">★ 5.0</span>
+          <span>상품평 10,318개</span>
+          <span>한 달간 5,000명 이상 구매</span>
+          <span>무료반품</span>
+        </div>
+
+        <dl class="spec-grid">
+          <div class="spec"><dt>버티컬 각도</dt><dd>57°</dd></div>
+          <div class="spec"><dt>감도 (DPI)</dt><dd>400 ~ 4,000</dd></div>
+          <div class="spec"><dt>연결</dt><dd>블루투스 + Logi Bolt · 최대 3대</dd></div>
+          <div class="spec"><dt>배터리</dt><dd>AA 1개 · 최대 24개월</dd></div>
+          <div class="spec"><dt>크기·무게</dt><dd>108×70×71mm · 125g</dd></div>
+          <div class="spec"><dt>특징</dt><dd>저소음 클릭 · SmartWheel</dd></div>
+        </dl>
+
+        <div class="criteria">
+          <h3>스펙톡이 본 구매 기준 3가지</h3>
+          <ul>
+            <li><b>연결 방식</b>: 블루투스 저에너지와 Logi Bolt USB 수신기 둘 다 지원, Easy-Switch로 최대 3대 전환.</li>
+            <li><b>손 크기</b>: 작은~중간 손에 맞춘 57° 설계. 손이 큰 편이면 한 사이즈 큰 ‘MX 버티컬’을 비교해 보세요.</li>
+            <li><b>가성비</b>: 상품평 71%가 “가성비는 적당한 편”이라고 답한 만큼, 가격보다 손에 맞는지·연결 구성이 먼저입니다.</li>
+          </ul>
+        </div>
+
+        <a class="cta" href="https://link.coupang.com/a/jBFWi0rpsW" target="_blank" rel="sponsored nofollow noopener">
+          <span>쿠팡에서 최저가 확인하기 <small>쿠팡 파트너스 링크 · 수수료 지급</small></span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <p class="fineprint">위 버튼은 쿠팡 파트너스 활동의 일환으로, 해당 링크를 통해 구매가 이루어지면 이 페이지 운영자가 일정액의 수수료를 제공받습니다. 구매 가격과 조건은 쿠팡 상품 페이지를 기준으로 확인해 주세요.</p>
+      </div>
+    </article>
+
+    <div class="empty" id="empty">이 카테고리의 제품은 곧 추가됩니다.</div>
+  </main>
+
+  <section class="block" aria-labelledby="checklist-title">
+    <h2 id="checklist-title">구매 전 <em>스펙 체크리스트</em></h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><div><b>연결 방식을 먼저 봅니다</b><p>블루투스인지 전용 USB 수신기인지, 멀티페어링이 몇 대까지 되는지 확인. 직장 PC처럼 블루투스가 막힌 환경이면 수신기 동봉 여부가 중요합니다.</p></div></div>
+      <div class="step"><div class="num">2</div><div><b>감도(DPI)는 과하지 않게</b><p>사무용은 1,600~4,000 DPI면 충분합니다. 높은 숫자보다 조절 가능 여부와 스크롤 휠 방식을 봅니다.</p></div></div>
+      <div class="step"><div class="num">3</div><div><b>손 크기와 기울기를 맞춥니다</b><p>버티컬 마우스는 손 크기 호환이 핵심입니다. 작은~중간 손은 LIFT, 큰 손은 더 큰 버티컬 모델을 비교하세요.</p></div></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="disc-foot">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+    <div class="links">
+      <a href="https://www.youtube.com/@spectok_kr" target="_blank" rel="noopener">유튜브 채널 스펙톡</a>
+      <a href="mailto:94cube@gmail.com">문의 메일</a>
+    </div>
+    <p>가격·평점·배송 정보는 2026-12-19 확인 기준이며, 쿠팡의 정책에 따라 변동될 수 있습니다. 제품 이미지는 이 페이지가 직접 만든 일러스트로 실제 제품 사진이 아닙니다.</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#picks .card');
+  var empty = document.getElementById('empty');
+  function apply(filter){
+    var shown = 0;
+    cards.forEach(function(c){
+      var ok = (filter === 'all') || (c.getAttribute('data-category') === filter);
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.style.display = shown === 0 ? 'block' : 'none';
+    chips.forEach(function(ch){
+      ch.setAttribute('aria-pressed', ch.getAttribute('data-filter') === filter ? 'true' : 'false');
+    });
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){ apply(ch.getAttribute('data-filter')); });
+  });
+})();
+</script>
+</body>
+</html>
